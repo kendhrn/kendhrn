@@ -1,8 +1,6 @@
 <!-- BANNER -->
 ![Banner](https://github.com/kendhrn/kendhrn/blob/main/ovo.png)
 
----
-
 # Kenny Dharmawan
 
 Currently studying Computer Science at [Xiamen University Malaysia](https://www.xmu.edu.my/). 
@@ -11,11 +9,6 @@ Building projects I'm passionate about while helping solve real-world problems. 
 My focus is on turning ideas into well-structured, dependable software, paying attention to the details that make it easy to use and easy to build on
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139)]()
-
-## Connect
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kendhn111@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/kendhrn) 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kenny-dharmawan-4a5257429/) 
 
 ## Tech & Tools
 
@@ -67,7 +60,8 @@ My focus is on turning ideas into well-structured, dependable software, paying a
   <img src="https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
 </div>
 
----
+## GitHub Stats
+![Kenny's GitHub stats](https://github-readme-stats.vercel.app/api?username=kendhrn&show_icons=true&theme=github_dark&hide_border=true)
 
 ## My Contribution Graph
 <picture>
@@ -75,3 +69,8 @@ My focus is on turning ideas into well-structured, dependable software, paying a
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kendhrn/kendhrn/output/pacman-contribution-graph.svg">
     <img alt="[game-name] contribution graph" src="https://raw.githubusercontent.com/kendhrn/kendhrn/output/pacman-contribution-graph.svg">
 </picture>
+
+## Connect
+[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kendhn111@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/kendhrn) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kenny-dharmawan-4a5257429/) 
