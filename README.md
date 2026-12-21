@@ -3,7 +3,7 @@
 
 ---
 
-# Hi, I'm Kenny Dharmawan
+# Kenny Dharmawan
 
 Currently studying Computer Science at [Xiamen University Malaysia](https://www.xmu.edu.my/). 
 Building projects I'm passionate about while helping solve real-world problems. Alongside that, I'm exploring how to build AI-powered software.
