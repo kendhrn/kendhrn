@@ -1,16 +1,18 @@
-## Hi there 👋
+<!-- BANNER -->
+![Banner](https://github.com/kendhrn/kendhrn/blob/main/ovo.png)
 
-<!--
-**kendhrn/kendhrn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+# Hi, I'm Kenny Dharmawan
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently studying Computer Science at [Xiamen University Malaysia](https://www.xmu.edu.my/). 
+Building projects I'm passionate about while helping solve real-world problems. Alongside that, I'm exploring how to build AI-powered software.
+
+My focus is on turning ideas into well-structured, dependable software, paying attention to the details that make it easy to use and easy to build on
+
+## My Contribution Graph
+<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kendhrn/kendhrn/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kendhrn/kendhrn/output/pacman-contribution-graph.svg">
+    <img alt="[game-name] contribution graph" src="https://raw.githubusercontent.com/kendhrn/kendhrn/output/pacman-contribution-graph.svg">
+</picture>
