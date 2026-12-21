@@ -6,7 +6,7 @@
 Currently studying Computer Science at [Xiamen University Malaysia](https://www.xmu.edu.my/). 
 Building projects I'm passionate about while helping solve real-world problems. Alongside that, I'm exploring how to build AI-powered software.
 
-My focus is on turning ideas into well-structured, dependable software, paying attention to the details that make it easy to use and easy to build on
+My focus is on turning ideas into well-structured, dependable software, paying attention to the details that make it easy to use and easy to build on.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139)]()
 
