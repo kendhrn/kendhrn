@@ -61,7 +61,7 @@ My focus is on turning ideas into well-structured, dependable software, paying a
 </div>
 
 ## GitHub Stats
-![Kenny's GitHub stats](https://github-readme-stats.vercel.app/api?username=kendhrn&show_icons=true&theme=github_dark&hide_border=true)
+[![GitHub Streak](https://streak-stats.demolab.com?user=kendhrn&theme=github-dark&border_radius=30)](https://git.io/streak-stats)
 
 ## My Contribution Graph
 <picture>
